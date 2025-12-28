@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eoghan Shannon - Business Card</title>
+    <style>
+        /* General Page Reset */
+        * {
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #e0e5ec; /* Light background to make card pop */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* --- Main Card Container --- */
+        .business-card {
+            background-color: #343a40; /* Space Grey */
+            width: 350px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            overflow: hidden;
+            text-align: center;
+            color: #ffffff;
+            border-top: 5px solid #4dabf7; /* Secondary Color: Electric Blue */
+        }
+
+        /* --- Headshot Section --- */
+        .headshot-section {
+            padding: 30px 20px 10px 20px;
+        }
+
+        .headshot {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #4dabf7; /* Matching Accent Border */
+            background-color: #ddd;
+        }
+
+        /* --- Name and Title --- */
+        h1 {
+            margin: 10px 0 5px 0;
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            margin: 0 0 25px 0;
+            font-size: 16px;
+            color: #adb5bd; /* Lighter grey for subtitle */
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        /* --- The 3 Separate Info Pieces --- */
+        .info-container {
+            /* This container holds the 3 items */
+            padding-bottom: 30px; 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .info-item {
+            background-color: #495057; /* Slightly lighter than card bg */
+            width: 85%;
+            
+            /* REQUESTED STYLING: Padding and Margins */
+            margin-top: 5px;
+            margin-bottom: 5px;
+            margin-left: auto;
+            margin-right: auto;
+            
+            padding-top: 12px;
+            padding-bottom: 12px;
+            padding-left: 20px;
+            padding-right: 20px;
+
+            border-radius: 6px;
+            font-size: 14px;
+            transition: transform 0.2s;
+        }
+
+        /* Optional hover effect */
+        .info-item:hover {
+            background-color: #4dabf7;
+            color: #121212;
+            cursor: pointer;
+            transform: scale(1.02);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="business-card">
+        
+        <div class="headshot-section">
+            <img src="https://via.placeholder.com/150/CCCCCC/808080?text=ES" alt="Eoghan Shannon Headshot" class="headshot">
+        </div>
+
+        <h1>Eoghan Shannon</h1>
+        <h2>IT Specialist</h2>
+
+        <div class="info-container">
+            
+            <div class="info-item">
+                <strong>Expertise:</strong> Cloud Systems & Security
+            </div>
+
+            <div class="info-item">
+                <strong>Location:</strong> Available Remote & On-site
+            </div>
+
+            <div class="info-item">
+                <strong>Contact:</strong> eoghan@example.com
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
